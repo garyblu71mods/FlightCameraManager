@@ -1,0 +1,64 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+*.sln.iml
+*.vcxproj.user
+*.csproj.user
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# Resharper files
+*_Resharper.xml
+
+# Test Results
+TestResults/
+*.trx
+
+# User-specific files
+[Uu]ser[Ss]ettings/
+[Tt]emp/
+[Tt]mp/
+
+# Rider IDE
+.idea/
+*.sln.iml
+
+# KSP-specific
+GameData/FlightCameraManager/Plugins/Flight Camera Manager.dll
+GameData/FlightCameraManager/Plugins/PluginData/FlightCameraManagerGlobal.txt
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.directory
+
+# Development tools
+*.exe
+*.inspector
+CameraInspector.exe
+camera_api.txt
